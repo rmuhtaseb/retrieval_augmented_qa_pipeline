@@ -1,0 +1,92 @@
+[
+  {
+    "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly.",
+    "header": "POL-001 - Annual Leave Policy",
+    "source_file": "POL-001.txt",
+    "chunk_id": 0
+  },
+  {
+    "text": "POL-001 - Annual Leave Policy\n\nLeave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager.",
+    "header": "POL-001 - Annual Leave Policy",
+    "source_file": "POL-001.txt",
+    "chunk_id": 1
+  },
+  {
+    "text": "POL-001 - Annual Leave Policy\n\nA maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "header": "POL-001 - Annual Leave Policy",
+    "source_file": "POL-001.txt",
+    "chunk_id": 2
+  },
+  {
+    "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval.",
+    "header": "POL-002 - Remote Work Policy",
+    "source_file": "POL-002.txt",
+    "chunk_id": 0
+  },
+  {
+    "text": "POL-002 - Remote Work Policy\n\nRemote work is not permitted during the probation period unless approved by the department head.",
+    "header": "POL-002 - Remote Work Policy",
+    "source_file": "POL-002.txt",
+    "chunk_id": 1
+  },
+  {
+    "text": "POL-002 - Remote Work Policy\n\nEmployees must be reachable during core hours of 10:00–15:00 and use approved secure devices.",
+    "header": "POL-002 - Remote Work Policy",
+    "source_file": "POL-002.txt",
+    "chunk_id": 2
+  },
+  {
+    "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval.",
+    "header": "POL-003 - Procurement & Expense Policy",
+    "source_file": "POL-003.txt",
+    "chunk_id": 0
+  },
+  {
+    "text": "POL-003 - Procurement & Expense Policy\n\nExpense claims must be submitted within 30 days of the expense with valid receipts.",
+    "header": "POL-003 - Procurement & Expense Policy",
+    "source_file": "POL-003.txt",
+    "chunk_id": 1
+  },
+  {
+    "text": "POL-003 - Procurement & Expense Policy\n\nCorporate cards may not be used for personal expenses under any circumstances.",
+    "header": "POL-003 - Procurement & Expense Policy",
+    "source_file": "POL-003.txt",
+    "chunk_id": 2
+  },
+  {
+    "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days.",
+    "header": "POL-004 - Information Security Policy",
+    "source_file": "POL-004.txt",
+    "chunk_id": 0
+  },
+  {
+    "text": "POL-004 - Information Security Policy\n\nConfidential data must not be shared through personal email or unapproved cloud services.",
+    "header": "POL-004 - Information Security Policy",
+    "source_file": "POL-004.txt",
+    "chunk_id": 1
+  },
+  {
+    "text": "POL-004 - Information Security Policy\n\nAll security incidents must be reported to the IT Security team within 24 hours.",
+    "header": "POL-004 - Information Security Policy",
+    "source_file": "POL-004.txt",
+    "chunk_id": 2
+  },
+  {
+    "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year.",
+    "header": "POL-005 - Training & Development Policy",
+    "source_file": "POL-005.txt",
+    "chunk_id": 0
+  },
+  {
+    "text": "POL-005 - Training & Development Policy\n\nTraining requests must be aligned to the employee's development plan and approved by the line manager.",
+    "header": "POL-005 - Training & Development Policy",
+    "source_file": "POL-005.txt",
+    "chunk_id": 1
+  },
+  {
+    "text": "POL-005 - Training & Development Policy\n\nCertification exam fees are reimbursed once upon passing, subject to proof of completion.",
+    "header": "POL-005 - Training & Development Policy",
+    "source_file": "POL-005.txt",
+    "chunk_id": 2
+  }
+]
