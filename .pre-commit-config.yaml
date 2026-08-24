@@ -1,0 +1,29 @@
+# Pre-commit hooks for the RAG pipeline.
+# Install once:   poetry run pre-commit install
+# Run manually:   poetry run pre-commit run --all-files
+#
+# Hooks run automatically on `git commit` against staged files. If a hook modifies
+# a file (e.g. ruff-format), the commit is aborted so you can review + re-stage.
+
+repos:
+  # --- Ruff: fast linter + formatter (replaces black, isort, flake8) ---
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.6.9
+    hooks:
+      # Linter (autofixes what it safely can)
+      - id: ruff
+        args: [--fix]
+      # Formatter (black-compatible)
+      - id: ruff-format
+
+  # --- Basic file hygiene (from pre-commit's own hook collection) ---
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace          # strip trailing spaces
+      - id: end-of-file-fixer            # ensure files end in a single newline
+      - id: check-yaml                   # validate YAML (prompts.yaml, this file)
+      - id: check-json                   # validate JSON (all your qa_pairs_*.json)
+      - id: check-added-large-files      # block accidentally committing big files
+        args: [--maxkb=1000]
+      - id: check-merge-conflict         # catch unresolved merge markers

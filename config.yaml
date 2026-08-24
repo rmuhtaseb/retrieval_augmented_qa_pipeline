@@ -1,0 +1,51 @@
+# Central configuration for the RAG pipeline.
+# Edit values here to change models, endpoints, and tunable parameters without touching code.
+# Loaded by rag_pipeline/config.py. Override the file location with the RAG_CONFIG_PATH env var.
+#
+# Precedence: an explicit CLI flag overrides the matching value here; this file overrides the
+
+embedder:
+  model: nomic-embed-text
+  url: http://localhost:11434/api/embed
+
+generator:
+  model: qwen2.5:7b        #llama3.2
+  url: http://localhost:11434/api/chat
+  temperature: 0.0
+
+retriever:
+  mode: dense              # "dense" or "hybrid"
+  rrf_k: 60                # Reciprocal Rank Fusion damping constant (hybrid mode)
+  candidate_multiplier: 5  # how many candidates per source to fetch before fusion
+  rerank_candidate_k: 10   # candidates fetched before reranking down to top_k
+  cohere_api_key:
+  cohere_rerank_model: rerank-english-v3.0
+
+chunking:
+  chunk_size: 400          # target words per chunk (fixed_size strategy)
+  overlap: 50              # word overlap between consecutive chunks (fixed_size)
+  max_chunk_chars: 1500    # safety cap for a single sentence (sentence strategy)
+
+query_rewriter:
+  model: qwen2.5:7b
+  url: http://localhost:11434/api/chat
+  temperature: 0.0
+  max_length_ratio: 2.0
+
+agent:
+  model: qwen2.5:7b
+  url: http://localhost:11434/api/chat
+  temperature: 0.0
+
+query_decomposer:
+  model: llama3.2
+  url: http://localhost:11434/api/chat
+  temperature: 0.0
+  max_subquestions: 5
+
+evaluation:
+  model: qwen2.5:7b
+  base_url: http://localhost:11434
+  temperature: 0.0
+  max_workers: 4          # RAGAS-only (custom judge runs serially)
+  timeout: 600            # RAGAS-only

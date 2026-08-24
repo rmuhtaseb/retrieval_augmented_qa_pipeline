@@ -1,0 +1,233 @@
+[
+  {
+    "question": "How many annual leave days can I carry over?",
+    "expected_answer": "A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "expected_chunks": [
+      "POL-001.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-001.txt#2",
+      "POL-001.txt#0",
+      "POL-001.txt#1"
+    ],
+    "hit_at_k": true,
+    "recall_at_k": 1.0,
+    "ndcg_at_k": 0.631,
+    "generated_answer": "A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 1.0,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.237,
+    "generation_latency_sec": 27.138,
+    "total_latency_sec": 27.375,
+    "embed_tokens": 10,
+    "prompt_tokens": 380,
+    "completion_tokens": 25
+  },
+  {
+    "question": "What approval is needed for a purchase of AED 7,000?”,",
+    "expected_answer": "Any purchase above AED 5,000 requires two quotations and department-head approval",
+    "expected_chunks": [
+      "POL-003.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-003.txt#0",
+      "POL-005.txt#0",
+      "POL-003.txt#1"
+    ],
+    "hit_at_k": true,
+    "recall_at_k": 1.0,
+    "ndcg_at_k": 1.0,
+    "generated_answer": "For a purchase of AED 7,000, two quotations and department-head approval are required according to POL-003.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 0.8,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.235,
+    "generation_latency_sec": 9.582,
+    "total_latency_sec": 9.818,
+    "embed_tokens": 16,
+    "prompt_tokens": 381,
+    "completion_tokens": 30
+  },
+  {
+    "question": "Is it fine to pay for personal expenses using the company credit card?",
+    "expected_answer": "Corporate cards may not be used for personal expenses under any circumstances.",
+    "expected_chunks": [
+      "POL-003.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-003.txt#2",
+      "POL-001.txt#0",
+      "POL-002.txt#0"
+    ],
+    "hit_at_k": false,
+    "recall_at_k": 0.0,
+    "ndcg_at_k": 0.0,
+    "generated_answer": "No, it is not fine to pay for personal expenses using the company credit card. Corporate cards may not be used for personal expenses under any circumstances.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 1.0,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.082,
+    "generation_latency_sec": 9.716,
+    "total_latency_sec": 9.798,
+    "embed_tokens": 14,
+    "prompt_tokens": 366,
+    "completion_tokens": 31
+  },
+  {
+    "question": "What is the parental leave entitlement?",
+    "expected_answer": "Not answerable from the corpus - no policy covers parental leave.",
+    "expected_chunks": [],
+    "is_unanswerable": true,
+    "retrieved_chunks": [
+      "POL-001.txt#2",
+      "POL-001.txt#0",
+      "POL-001.txt#1"
+    ],
+    "hit_at_k": null,
+    "recall_at_k": null,
+    "ndcg_at_k": null,
+    "generated_answer": "I don't have enough information in the provided documents to answer that.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 1.0,
+    "correctly_refused": true,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.077,
+    "generation_latency_sec": 8.546,
+    "total_latency_sec": 8.624,
+    "embed_tokens": 7,
+    "prompt_tokens": 377,
+    "completion_tokens": 15
+  },
+  {
+    "question": "What rule involves the number 90 days?",
+    "expected_answer": "Passwords must be rotated every 90 days (POL-004).",
+    "expected_chunks": [
+      "POL-004.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-001.txt#2",
+      "POL-001.txt#1",
+      "POL-001.txt#0"
+    ],
+    "hit_at_k": false,
+    "recall_at_k": 0.0,
+    "ndcg_at_k": 0.0,
+    "generated_answer": "I don't have enough information in the provided documents to answer that.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 0.0,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.064,
+    "generation_latency_sec": 6.489,
+    "total_latency_sec": 6.552,
+    "embed_tokens": 9,
+    "prompt_tokens": 380,
+    "completion_tokens": 15
+  },
+  {
+    "question": "hw many leve dyas cary 2 nxt yr",
+    "expected_answer": "According to POL-001, a maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "expected_chunks": [
+      "POL-001.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-001.txt#2",
+      "POL-003.txt#0",
+      "POL-004.txt#0"
+    ],
+    "hit_at_k": false,
+    "recall_at_k": 0.0,
+    "ndcg_at_k": 0.0,
+    "generated_answer": "A maximum of 10 unused leave days may be carried over to the following year.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 1.0,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.068,
+    "generation_latency_sec": 7.242,
+    "total_latency_sec": 7.31,
+    "embed_tokens": 11,
+    "prompt_tokens": 374,
+    "completion_tokens": 19
+  },
+  {
+    "question": "wut hapns if i dnt tel it abt a hak within a day",
+    "expected_answer": "All security incidents must be reported to the IT Security team within 24 hours.",
+    "expected_chunks": [
+      "POL-004.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-004.txt#2",
+      "POL-002.txt#0",
+      "POL-001.txt#1"
+    ],
+    "hit_at_k": false,
+    "recall_at_k": 0.0,
+    "ndcg_at_k": 0.0,
+    "generated_answer": "All security incidents must be reported to the IT Security team within 24 hours.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 1.0,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.13,
+    "generation_latency_sec": 10.139,
+    "total_latency_sec": 10.269,
+    "embed_tokens": 17,
+    "prompt_tokens": 374,
+    "completion_tokens": 18
+  },
+  {
+    "question": "How many days can I work remotely per week, and can I use my corporate card for personal expenses?",
+    "expected_answer": "Employees may work remotely up to 2 days per week (POL-002); Corporate cards may not be used for personal expenses under any circumstances (POL-003).",
+    "expected_chunks": [
+      "POL-002.txt#0",
+      "POL-003.txt#0"
+    ],
+    "is_unanswerable": false,
+    "retrieved_chunks": [
+      "POL-002.txt#0",
+      "POL-002.txt#2",
+      "POL-003.txt#2"
+    ],
+    "hit_at_k": true,
+    "recall_at_k": 0.5,
+    "ndcg_at_k": 1.0,
+    "generated_answer": "You may work remotely up to 2 days per week with manager approval. Corporate cards may not be used for personal expenses under any circumstances.",
+    "groundedness_faithfulness": 1.0,
+    "correctness_factual": 0.8,
+    "correctly_refused": null,
+    "rewrite_latency_sec": 0.0,
+    "decompose_latency_sec": 0.0,
+    "agent_cleanup_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.163,
+    "generation_latency_sec": 14.642,
+    "total_latency_sec": 14.805,
+    "embed_tokens": 21,
+    "prompt_tokens": 378,
+    "completion_tokens": 29
+  }
+]

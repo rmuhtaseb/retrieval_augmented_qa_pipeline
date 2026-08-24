@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Poetry
+# (poetry.lock IS committed — it pins exact dependency versions for reproducibility)
+
+# Built indexes and eval outputs (regenerable)
+indexes/*/
+results/*.json
+
+# Keep the empty dirs tracked
+!indexes/.gitkeep
+!results/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Pre-commit
+.pre-commit-cache/

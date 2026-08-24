@@ -1,0 +1,47 @@
+[tool.poetry]
+name = "retrieval_augmented_qa_pipeline"
+version = "0.1.0"
+description = "RAG pipeline for company-policy Q&A"
+authors = ["Rand Muhtaseb"]
+readme = "README.md"
+packages = [{ include = "rag_pipeline", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+requests = "*"
+faiss-cpu = "1.9.0.post1"
+numpy = "*"
+rank-bm25 = "*"
+pyyaml = "*"
+cohere = "*"
+langchain-ollama = "^1.1.0"
+ragas = "0.4.3"
+langchain-community = "0.3.31"
+langchain-google-vertexai = "^3.2.4"
+tiktoken = "^0.14.0"
+scikit-learn = ">=1.7,<1.8"
+
+[tool.poetry.group.dev.dependencies]
+pre-commit = "*"
+ruff = "*"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "scripts"]
+
+[tool.ruff.lint]
+# E/W = pycodestyle, F = pyflakes, I = isort, UP = pyupgrade, B = bugbear
+select = ["E", "W", "F", "I", "UP", "B"]
+# E501 (line too long) is handled by the formatter; ignore the lint version.
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["rag_pipeline"]
+
+[tool.poetry.scripts]
+rag_pipeline = "rag_pipeline.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

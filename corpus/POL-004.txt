@@ -1,0 +1,4 @@
+POL-004 - Information Security Policy
+Passwords must be at least 12 characters and rotated every 90 days.
+Confidential data must not be shared through personal email or unapproved cloud services.
+All security incidents must be reported to the IT Security team within 24 hours.

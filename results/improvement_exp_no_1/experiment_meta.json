@@ -1,0 +1,5 @@
+{
+  "chunking": "fixed",
+  "rerank": true,
+  "mode": "hybrid"
+}

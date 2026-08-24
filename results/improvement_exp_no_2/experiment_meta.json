@@ -1,0 +1,6 @@
+{
+  "chunking": "fixed",
+  "rerank": true,
+  "mode": "hybrid",
+  "query_rewrite": true
+}

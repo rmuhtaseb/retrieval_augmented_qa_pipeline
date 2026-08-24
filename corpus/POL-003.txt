@@ -1,0 +1,4 @@
+POL-003 - Procurement & Expense Policy
+Any purchase above AED 5,000 requires two quotations and department-head approval.
+Expense claims must be submitted within 30 days of the expense with valid receipts.
+Corporate cards may not be used for personal expenses under any circumstances.

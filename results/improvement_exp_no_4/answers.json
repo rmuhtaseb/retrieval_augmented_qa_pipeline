@@ -1,0 +1,326 @@
+[
+  {
+    "question": "How many annual leave days can I carry over?",
+    "answer": "A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "expected_chunks": null,
+    "source_file": "POL-001.txt",
+    "chunk_id": 0,
+    "generated_answer": "A maximum of 10 unused leave days may be carried over to the following year.",
+    "embed_tokens": 20,
+    "prompt_tokens": 567,
+    "completion_tokens": 19,
+    "retrieved": [
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      },
+      {
+        "source_file": "POL-005.txt",
+        "chunk_id": 0,
+        "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year. Training requests must be aligned to the employee's development plan and approved by the line manager. Certification exam fees are reimbursed once upon passing, subject to proof of completion."
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.9000914560019737,
+    "generation_latency_sec": 35.218463444994995,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 10.543390540013206,
+    "total_latency_sec": 47.661945441010175,
+    "total_cost": 0.0002598
+  },
+  {
+    "question": "What approval is needed for a purchase of AED 7,000?”,",
+    "answer": "Any purchase above AED 5,000 requires two quotations and department-head approval",
+    "expected_chunks": null,
+    "source_file": "POL-003.txt",
+    "chunk_id": 0,
+    "generated_answer": "For a purchase of AED 7,000, two quotations and department-head approval are required.",
+    "embed_tokens": 35,
+    "prompt_tokens": 567,
+    "completion_tokens": 23,
+    "retrieved": [
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      },
+      {
+        "source_file": "POL-005.txt",
+        "chunk_id": 0,
+        "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year. Training requests must be aligned to the employee's development plan and approved by the line manager. Certification exam fees are reimbursed once upon passing, subject to proof of completion."
+      },
+      {
+        "source_file": "POL-004.txt",
+        "chunk_id": 0,
+        "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days. Confidential data must not be shared through personal email or unapproved cloud services. All security incidents must be reported to the IT Security team within 24 hours."
+      },
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.3098768209893024,
+    "generation_latency_sec": 14.802809576998698,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 4.169282683011261,
+    "total_latency_sec": 20.28196908099926,
+    "total_cost": 0.00026815000000000004
+  },
+  {
+    "question": "Is it fine to pay for personal expenses using the company credit card?",
+    "answer": "Corporate cards may not be used for personal expenses under any circumstances.",
+    "expected_chunks": null,
+    "source_file": "POL-003.txt",
+    "chunk_id": 0,
+    "generated_answer": "No, corporate cards may not be used for personal expenses under any circumstances.",
+    "embed_tokens": 25,
+    "prompt_tokens": 564,
+    "completion_tokens": 16,
+    "retrieved": [
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      },
+      {
+        "source_file": "POL-004.txt",
+        "chunk_id": 0,
+        "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days. Confidential data must not be shared through personal email or unapproved cloud services. All security incidents must be reported to the IT Security team within 24 hours."
+      },
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.1680976990028284,
+    "generation_latency_sec": 20.280581398008508,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 2.4118783230078407,
+    "total_latency_sec": 23.860557420019177,
+    "total_cost": 0.00025445000000000003
+  },
+  {
+    "question": "What is the parental leave entitlement?",
+    "answer": "Not answerable from the corpus - no policy covers parental leave.",
+    "expected_chunks": null,
+    "source_file": null,
+    "chunk_id": null,
+    "generated_answer": "I don't have enough information in the provided documents to answer that.",
+    "embed_tokens": 16,
+    "prompt_tokens": 564,
+    "completion_tokens": 15,
+    "retrieved": [
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      },
+      {
+        "source_file": "POL-005.txt",
+        "chunk_id": 0,
+        "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year. Training requests must be aligned to the employee's development plan and approved by the line manager. Certification exam fees are reimbursed once upon passing, subject to proof of completion."
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.917840744004934,
+    "generation_latency_sec": 5.81254632701166,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 5.624564212994301,
+    "total_latency_sec": 13.354951284010895,
+    "total_cost": 0.00025168000000000006
+  },
+  {
+    "question": "What rule involves the number 90 days?",
+    "answer": "Passwords must be rotated every 90 days (POL-004).",
+    "expected_chunks": null,
+    "source_file": "POL-004.txt",
+    "chunk_id": 0,
+    "generated_answer": "Passwords must be rotated every 90 days.",
+    "embed_tokens": 9,
+    "prompt_tokens": 480,
+    "completion_tokens": 11,
+    "retrieved": [
+      {
+        "source_file": "POL-004.txt",
+        "chunk_id": 0,
+        "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days. Confidential data must not be shared through personal email or unapproved cloud services. All security incidents must be reported to the IT Security team within 24 hours."
+      },
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.7421758550044615,
+    "generation_latency_sec": 10.968385866988683,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 0.9352756459993543,
+    "total_latency_sec": 12.645837367992499,
+    "total_cost": 0.00021077
+  },
+  {
+    "question": "hw many leve dyas cary 2 nxt yr",
+    "answer": "According to POL-001, a maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited.",
+    "expected_chunks": null,
+    "source_file": "POL-001.txt",
+    "chunk_id": 0,
+    "generated_answer": "A maximum of 10 unused leave days may be carried over to the following year.",
+    "embed_tokens": 11,
+    "prompt_tokens": 494,
+    "completion_tokens": 19,
+    "retrieved": [
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      },
+      {
+        "source_file": "POL-005.txt",
+        "chunk_id": 0,
+        "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year. Training requests must be aligned to the employee's development plan and approved by the line manager. Certification exam fees are reimbursed once upon passing, subject to proof of completion."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 0.7766471979994094,
+    "generation_latency_sec": 3.440423854000983,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 0.6261988659971394,
+    "total_latency_sec": 4.843269917997532,
+    "total_cost": 0.00022943000000000003
+  },
+  {
+    "question": "wut hapns if i dnt tel it abt a hak within a day",
+    "answer": "All security incidents must be reported to the IT Security team within 24 hours.",
+    "expected_chunks": null,
+    "source_file": "POL-004.txt",
+    "chunk_id": 0,
+    "generated_answer": "I don't have enough information in the provided documents to answer that.",
+    "embed_tokens": 23,
+    "prompt_tokens": 567,
+    "completion_tokens": 15,
+    "retrieved": [
+      {
+        "source_file": "POL-004.txt",
+        "chunk_id": 0,
+        "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days. Confidential data must not be shared through personal email or unapproved cloud services. All security incidents must be reported to the IT Security team within 24 hours."
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      },
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.2070864400011487,
+    "generation_latency_sec": 14.121252030003234,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 2.3188675609999336,
+    "total_latency_sec": 17.647206031004316,
+    "total_cost": 0.00025379
+  },
+  {
+    "question": "How many days can I work remotely per week, and can I use my corporate card for personal expenses?",
+    "answer": "Employees may work remotely up to 2 days per week (POL-002); Corporate cards may not be used for personal expenses under any circumstances (POL-003).",
+    "expected_chunks": [
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0
+      }
+    ],
+    "source_file": null,
+    "chunk_id": null,
+    "generated_answer": "You may work remotely up to 2 days per week with manager approval. Corporate cards may not be used for personal expenses under any circumstances.",
+    "embed_tokens": 20,
+    "prompt_tokens": 650,
+    "completion_tokens": 29,
+    "retrieved": [
+      {
+        "source_file": "POL-002.txt",
+        "chunk_id": 0,
+        "text": "POL-002 - Remote Work Policy\n\nEmployees may work remotely up to 2 days per week with manager approval. Remote work is not permitted during the probation period unless approved by the department head. Employees must be reachable during core hours of 10:00–15:00 and use approved secure devices."
+      },
+      {
+        "source_file": "POL-001.txt",
+        "chunk_id": 0,
+        "text": "POL-001 - Annual Leave Policy\n\nAll full-time employees are entitled to 30 calendar days of annual leave per year, accrued monthly. Leave requests must be submitted at least 7 working days in advance through the HR portal and approved by the line manager. A maximum of 10 unused leave days may be carried over to the following year; any excess is forfeited."
+      },
+      {
+        "source_file": "POL-004.txt",
+        "chunk_id": 0,
+        "text": "POL-004 - Information Security Policy\n\nPasswords must be at least 12 characters and rotated every 90 days. Confidential data must not be shared through personal email or unapproved cloud services. All security incidents must be reported to the IT Security team within 24 hours."
+      },
+      {
+        "source_file": "POL-003.txt",
+        "chunk_id": 0,
+        "text": "POL-003 - Procurement & Expense Policy\n\nAny purchase above AED 5,000 requires two quotations and department-head approval. Expense claims must be submitted within 30 days of the expense with valid receipts. Corporate cards may not be used for personal expenses under any circumstances."
+      },
+      {
+        "source_file": "POL-005.txt",
+        "chunk_id": 0,
+        "text": "POL-005 - Training & Development Policy\n\nEach employee is entitled to a training budget of AED 8,000 per calendar year. Training requests must be aligned to the employee's development plan and approved by the line manager. Certification exam fees are reimbursed once upon passing, subject to proof of completion."
+      }
+    ],
+    "rewrite_latency_sec": 0.0,
+    "retrieval_latency_sec": 1.2114610080025159,
+    "generation_latency_sec": 22.807306080008857,
+    "agent_cleanup_latency_sec": 0.0,
+    "decompose_latency_sec": 3.5638592489995062,
+    "total_latency_sec": 27.58262633701088,
+    "total_cost": 0.000309
+  }
+]

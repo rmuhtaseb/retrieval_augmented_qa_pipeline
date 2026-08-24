@@ -1,0 +1,6 @@
+{
+  "chunking": "fixed",
+  "rerank": true,
+  "mode": "hybrid",
+  "agent_cleanup_tool": true
+}

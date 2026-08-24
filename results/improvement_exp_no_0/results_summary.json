@@ -1,0 +1,20 @@
+{
+  "num_questions": 8,
+  "num_answerable": 7,
+  "num_unanswerable": 1,
+  "hit_rate_at_3": 0.429,
+  "recall_at_3": 0.357,
+  "ndcg_at_3": 0.376,
+  "refusal_accuracy_on_unanswerable": 1.0,
+  "mean_groundedness_faithfulness": 1.0,
+  "mean_correctness_factual": 0.825,
+  "mean_rewrite_latency_sec": 0.0,
+  "mean_decompose_latency_sec": 0.0,
+  "mean_agent_cleanup_latency_sec": 0.0,
+  "mean_retrieval_latency_sec": 0.132,
+  "mean_generation_latency_sec": 11.687,
+  "mean_total_latency_sec": 11.819,
+  "mean_embed_tokens_per_query": 13.1,
+  "mean_prompt_tokens": 376.2,
+  "mean_completion_tokens": 22.8
+}
